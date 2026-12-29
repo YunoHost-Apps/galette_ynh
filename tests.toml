@@ -4,10 +4,6 @@ test_format = 1.0
 
 exclude = ["upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c", "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"]
 
-[default.curl_tests]
-home.path = "/"
-home.expect_return_code = 200
-
     # -------------------------------
     # Default args to use for install
     # -------------------------------
@@ -21,12 +17,18 @@ test_upgrade_from.1b1eadcee1120366998263faa4d54ac4e4ffed9c.name = "Upgrade from 
 
 test_upgrade_from.5338064f14ff44f3290eaad82009c8356c1c4a3e.name = "Upgrade from 1.2.0.1~ynh1"
 
+# Default curl tests
+[default.curl_tests]
+home.path = "/"
+home.expect_return_code = 200
+
 # This is an additional test suite
 [upgrade]
 
-    # On additional tests suites, you can decide to run only specific tests
-    only = ["upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c", "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"]
+# On additional tests suites, you can decide to run only specific tests
+only = ["upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c", "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"]
 
-    [default.curl_tests]
-    home.path = "/"
-    home.expect_return_code = 503
+[default.curl_tests]
+home.path = "/"
+home.expect_return_code = 503
+
