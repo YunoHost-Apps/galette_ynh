@@ -23,5 +23,5 @@ test_upgrade_from.5338064f14ff44f3290eaad82009c8356c1c4a3e.name = "Upgrade from 
     only = ["upgrade"]
 
     [upgrade.curl_tests]
-    #home.path = "/"
+    home.path = "/"
     home.expect_title = "Galette needs update!
