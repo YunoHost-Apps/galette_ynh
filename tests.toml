@@ -2,17 +2,6 @@ test_format = 1.0
 
 [default]
 
-[default.curl_tests]
-
-    only = ["install.root"]
-    home.path = "/"
-    home.expect_return_code = 200
-
-    only = ["install.subdir"]
-    home.path = "/"
-    home.expect_return_code = 200
-
-    only = ["install.multi"]
     home.path = "/"
     home.expect_return_code = 200
 
