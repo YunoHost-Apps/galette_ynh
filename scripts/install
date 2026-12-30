@@ -34,8 +34,6 @@ ynh_config_add_logrotate
 #=================================================
 ynh_script_progression "Setting up $app..."
 
-ynh_exec_as_app touch $install_dir/galette/data/ENABLE_INSTALL
-
 pushd "$install_dir"
 	ynh_hide_warnings ynh_exec_as_app php$php_version bin/console galette:install \
                                                                      --dbtype=pgsql \
