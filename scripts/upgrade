@@ -25,10 +25,6 @@ ynh_config_add_nginx
 
 ynh_config_add_logrotate
 
-ynh_exec_as_app touch $install_dir/galette/data/ENABLE_INSTALL
-chown "$app" "$install_dir/galette/data/ENABLE_INSTALL"
-chmod 750 "$install_dir/galette/data/ENABLE_INSTALL"
-
 #=================================================
 # SECURE FILES AND DIRECTORIES
 #=================================================
