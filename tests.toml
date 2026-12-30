@@ -27,4 +27,4 @@ test_format = 1.0
 
     [upgrade.curl_tests]
     home.path = "/installer.php"
-    home.expect_return_code = 503
+    home.expect_return_code = 200
