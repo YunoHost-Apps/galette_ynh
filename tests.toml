@@ -2,12 +2,30 @@ test_format = 1.0
 
 [default]
 
-    only = [install]
+    only = [install.root]
     exclude = [
         "upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c",
         "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"
     ]
-    [install.curl_tests]
+    [install.root.curl_tests]
+    home.path = "/"
+    home.expect_return_code = 200
+
+    only = [install.subdir]
+    exclude = [
+        "upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c",
+        "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"
+    ]
+    [install.subdir.curl_tests]
+    home.path = "/"
+    home.expect_return_code = 200
+
+    only = [install.multi]
+    exclude = [
+        "upgrade.1b1eadcee1120366998263faa4d54ac4e4ffed9c",
+        "upgrade.5338064f14ff44f3290eaad82009c8356c1c4a3e"
+    ]
+    [install.multi.curl_tests]
     home.path = "/"
     home.expect_return_code = 200
 
